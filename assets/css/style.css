@@ -1,0 +1,119 @@
+
+:root {
+    --brand-dark-brown: #291b12;
+    --brand-yellow: #FFCD00;
+    --brand-background: #f8f9fa;
+    --brand-text-light: #f0e9e4;
+    --brand-text-dark: #3d2c21;
+    --brand-border: #e9ecef;
+    --sidebar-width: 260px;
+}
+
+body {
+    background-color: var(--brand-background);
+    color: var(--brand-text-dark);
+    font-family: 'Inter', sans-serif;
+}
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: var(--sidebar-width);
+    z-index: 100;
+    background-color: var(--brand-dark-brown);
+    border-right: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.main-wrapper {
+    margin-left: var(--sidebar-width);
+    display: flex; 
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.content-area {
+    padding: 2.5rem;
+    flex-grow: 1;
+}
+
+.sidebar-header {
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    height: 80px;
+}
+
+.sidebar-logo img {
+    max-height: 45px;
+    width: auto;
+    filter: brightness(0) invert(1);
+}
+
+.sidebar-nav {
+    padding-top: 1rem;
+}
+
+.nav-title {
+    padding: 0.75rem 1.5rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #8c7a6f;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.sidebar .nav-link {
+    font-weight: 500;
+    color: var(--brand-text-light);
+    padding: 0.8rem 1.5rem;
+    transition: all 0.2s ease-in-out;
+}
+
+.sidebar .nav-link .bi {
+    margin-right: 12px;
+    font-size: 1.2rem;
+    vertical-align: middle;
+}
+
+.sidebar .nav-link:hover {
+    color: #fff;
+    background-color: rgba(255, 205, 0, 0.1);
+}
+
+.sidebar .nav-link.active {
+    color: var(--brand-dark-brown);
+    font-weight: 600;
+    background-color: var(--brand-yellow);
+}
+
+
+.footer {
+    padding: 1.5rem 2.5rem;
+    color: #8c7a6f;
+    background-color: #ffffff; 
+    border-top: 1px solid var(--brand-border);
+}
+
+.btn-brand {
+    background-color: var(--brand-yellow);
+    border-color: var(--brand-yellow);
+    color: var(--brand-dark-brown);
+    font-weight: 600;
+    transition: all 0.2s ease-in-out;
+}
+.btn-brand:hover {
+    background-color: #e6b800;
+    border-color: #e6b800;
+    color: var(--brand-dark-brown);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+@media (max-width: 991.98px) {
+    .sidebar { left: -100%; }
+    .main-wrapper { margin-left: 0; }
+}
